@@ -1,1 +1,3 @@
-Welcome to the Merlin wiki!
+Welcome to the Merlin docs!
+
+Merlin is a dynamicly and strongly typed programming language build to allow developers to leverage concurrency to speed up their programs.
